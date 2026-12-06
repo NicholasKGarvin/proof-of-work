@@ -1,0 +1,218 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Nick Garvin · Proof of Work</title>
+<meta name="description" content="Every newsletter, podcast, talk, book and build Nick Garvin has made, mapped as a universe you can fly through. Make your own in five minutes." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Nick Garvin · Proof of Work" />
+<meta property="og:description" content="Ten years of work as a universe: one galaxy per kind of work, one star per piece. Fly through it, or make your own." />
+<meta property="og:url" content="https://nicholaskgarvin.github.io/Web3Edu/" />
+<meta property="og:image" content="https://nicholaskgarvin.github.io/Web3Edu/assets/front/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@NicholasKGarvin" />
+<meta name="twitter:title" content="Nick Garvin · Proof of Work" />
+<meta name="twitter:description" content="Ten years of work as a universe. Fly through it, or make your own." />
+<meta name="twitter:image" content="https://nicholaskgarvin.github.io/Web3Edu/assets/front/og.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root { --bg:#05060b; --ink:#eef1f8; --dim:#9aa3b8; --line:rgba(255,255,255,.09); --card:rgba(255,255,255,.035); --gold:#ffd166; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+
+  header.hero { position:relative; min-height:min(92vh,860px); display:flex; align-items:flex-end; overflow:hidden; }
+  .hero .bg { position:absolute; inset:0; background:url(assets/front/hero.jpg) center/cover no-repeat; transform:scale(1.06); animation:drift 40s ease-in-out infinite alternate; }
+  .hero::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,rgba(5,6,11,.25) 0%,rgba(5,6,11,.1) 35%,rgba(5,6,11,.85) 78%,var(--bg) 100%); }
+  @keyframes drift { to { transform:scale(1.14) translate(-1.5%,1%); } }
+  @media (prefers-reduced-motion:reduce) { .hero .bg { animation:none; } }
+  nav { position:absolute; top:0; left:0; right:0; z-index:3; display:flex; justify-content:space-between; align-items:center; padding:20px 24px; font-size:14px; }
+  nav .me { font-weight:700; letter-spacing:.2px; text-decoration:none; }
+  nav .me b { color:var(--gold); font-weight:700; }
+  nav .links a { color:var(--dim); text-decoration:none; margin-left:20px; }
+  nav .links a:hover { color:var(--ink); }
+  .hero .wrap { position:relative; z-index:2; padding-bottom:64px; width:100%; }
+  .kicker { color:var(--gold); font-weight:600; font-size:13px; letter-spacing:2.4px; text-transform:uppercase; margin:0 0 14px; }
+  h1 { font-size:clamp(40px,7vw,84px); line-height:1.02; letter-spacing:-2px; margin:0 0 18px; font-weight:800; max-width:13ch; }
+  .lede { font-size:clamp(17px,2vw,20px); color:#c9d0de; max-width:600px; margin:0 0 30px; }
+  .cta { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:14px 24px; border-radius:999px; font-weight:600; text-decoration:none; font-size:16px; transition:transform .15s, background .2s; }
+  .btn:hover { transform:translateY(-1px); }
+  .btn.main { background:var(--gold); color:#141005; }
+  .btn.ghost { border:1px solid rgba(255,255,255,.25); background:rgba(10,12,20,.45); backdrop-filter:blur(8px); }
+  .btn.ghost:hover { background:rgba(255,255,255,.1); }
+  .stats { display:flex; gap:28px; flex-wrap:wrap; margin-top:34px; color:var(--dim); font-size:14px; }
+  .stats b { display:block; color:var(--ink); font-size:26px; font-weight:700; letter-spacing:-.5px; }
+
+  section { padding:72px 0; border-top:1px solid var(--line); }
+  h2 { font-size:clamp(26px,3.4vw,36px); letter-spacing:-.8px; margin:0 0 10px; line-height:1.15; }
+  .sub { color:var(--dim); margin:0 0 32px; max-width:640px; }
+
+  .about { display:grid; grid-template-columns:1.1fr 1fr; gap:48px; align-items:center; }
+  .about p { color:#c9d0de; margin:0 0 14px; }
+  .about img { width:100%; height:auto; border-radius:18px; border:1px solid var(--line); display:block; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+  .tags span { font-size:13px; padding:5px 12px; border-radius:999px; border:1px solid var(--line); color:var(--dim); }
+
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; text-decoration:none; display:flex; flex-direction:column; gap:8px; transition:border-color .2s, transform .2s, background .2s; min-height:200px; }
+  .card:hover { border-color:rgba(255,255,255,.28); background:rgba(255,255,255,.06); transform:translateY(-2px); }
+  .card .k { font-size:12px; letter-spacing:1.6px; text-transform:uppercase; font-weight:600; }
+  .card h3 { margin:0; font-size:18px; line-height:1.3; letter-spacing:-.2px; }
+  .card p { margin:0; color:var(--dim); font-size:14px; flex:1; }
+  .card .go { font-size:14px; font-weight:600; color:var(--ink); }
+
+  .make { display:grid; grid-template-columns:1fr 1.1fr; gap:48px; align-items:center; }
+  .make img { width:100%; height:auto; border-radius:18px; border:1px solid var(--line); display:block; }
+  .steps { list-style:none; padding:0; margin:0 0 28px; counter-reset:s; }
+  .steps li { counter-increment:s; display:flex; gap:14px; margin-bottom:14px; color:#c9d0de; }
+  .steps li::before { content:counter(s); flex:none; width:28px; height:28px; border-radius:50%; background:rgba(255,209,102,.14); color:var(--gold); font-weight:700; font-size:14px; display:grid; place-items:center; }
+
+  footer { border-top:1px solid var(--line); padding:36px 0 48px; color:var(--dim); font-size:14px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  footer a { color:var(--dim); text-decoration:none; margin-right:18px; }
+  footer a:hover { color:var(--ink); }
+
+  @media (max-width:900px) { .grid { grid-template-columns:repeat(2,1fr); } .about, .make { grid-template-columns:1fr; gap:32px; } .make img { order:-1; } }
+  @media (max-width:560px) {
+    .wrap { padding:0 16px; } nav { padding:16px; } nav .links a:not(.x) { display:none; }
+    .grid { grid-template-columns:1fr; } .card { min-height:0; } section { padding:56px 0; }
+    .hero .wrap { padding-bottom:44px; } .btn { padding:13px 20px; } .stats { gap:20px; }
+  }
+</style>
+<header class="hero">
+  <div class="bg" role="img" aria-label="The Proof of Work universe: a glass brain surrounded by galaxies of work"></div>
+  <nav>
+    <a class="me" href="#top">Nick Garvin · <b>Proof of Work</b></a>
+    <div class="links">
+      <a href="#featured">Featured</a>
+      <a href="#make">Make your own</a>
+      <a href="https://consciousconcepts.substack.com" target="_blank" rel="noopener">Newsletter</a>
+      <a class="x" href="https://x.com/NicholasKGarvin" target="_blank" rel="noopener">X</a>
+      <a class="x" href="https://www.linkedin.com/in/nick-garvin" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </nav>
+  <div class="wrap">
+    <p class="kicker">Educator · Writer · Builder</p>
+    <h1>A decade of work, mapped as a universe.</h1>
+    <p class="lede">Every newsletter, podcast, talk, book and build I've made since 2015. Each galaxy is one kind of work and each star is one piece, chained in order like blocks.</p>
+    <div class="cta">
+      <a class="btn main" href="https://claude.ai/artifact/F4U5R1fxLXGdiixKC1ZJQF" target="_blank" rel="noopener">Enter the universe →</a>
+      <a class="btn ghost" href="https://claude.ai/artifact/AFihxaFrau997zwcqKZ6ZN" target="_blank" rel="noopener">✦ Make your own</a>
+    </div>
+    <div class="stats" id="stats">
+      <div><b id="s-n">350+</b>pieces of work</div>
+      <div><b id="s-g">9</b>galaxies</div>
+      <div><b id="s-y">12</b>years</div>
+      <div><b>88</b>Web3Weekly issues</div>
+      <div><b>11K</b>followers on X</div>
+      <div><b>13K+</b>followers on LinkedIn</div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap about">
+    <div>
+      <h2>Hi, I'm Nick.</h2>
+      <p>I'm an educational technology coach. I help teachers and teams use new technology, from Web3 to AI, in ways that give people more agency, not less.</p>
+      <p>I write <a href="https://consciousconcepts.substack.com" target="_blank" rel="noopener">Web3Weekly</a>, co-wrote <i>Designing for AGENCY</i>, host live shows and workshops, and work with Qualoo Network on education, applied AI, community and communications.</p>
+      <p>This site is my proof of work: everything in one place, so you can see the thread that runs through it.</p>
+      <div class="tags"><span>AI in education</span><span>Web3</span><span>Agency</span><span>Coaching</span><span>Travel</span></div>
+    </div>
+    <img src="assets/front/brain.jpg" alt="A glass brain with a golden infinity pencil inside" loading="lazy" width="960" height="540" />
+  </div>
+</section>
+
+<section id="featured">
+  <div class="wrap">
+    <h2>Start here</h2>
+    <p class="sub">Four pieces that show what I'm working on now.</p>
+    <div class="grid">
+      <a class="card" href="https://www.amazon.com/DESIGNING-AGENCY-PLAYBOOK-HUMAN-CENTERED-TRANSFORMATION/dp/B0GYNX7FPS" target="_blank" rel="noopener">
+        <span class="k" style="color:#ffd84d">Book</span>
+        <h3>Designing for AGENCY</h3>
+        <p>A playbook for human-centered transformation in schools.</p>
+        <span class="go">On Amazon ↗</span>
+      </a>
+      <a class="card" id="f-news" href="https://consciousconcepts.substack.com" target="_blank" rel="noopener">
+        <span class="k" style="color:#4f9dff">Latest newsletter</span>
+        <h3 id="f-news-t">Web3Weekly</h3>
+        <p id="f-news-d">Weekly notes on Web3, AI and building with agency.</p>
+        <span class="go">Read on Substack ↗</span>
+      </a>
+      <a class="card" href="https://claude.ai/artifact/F4U5R1fxLXGdiixKC1ZJQF" target="_blank" rel="noopener">
+        <span class="k" style="color:#2fd08c">Latest talk</span>
+        <h3>Designing for Agency workshops</h3>
+        <p>KORCOS 2026 in South Korea and EARCOS 2026 in Bangkok.</p>
+        <span class="go">See it in the universe →</span>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=-PGGo2_aYos" target="_blank" rel="noopener">
+        <span class="k" style="color:#ff4f7a">Podcast</span>
+        <h3>Web3 Weekly live</h3>
+        <p>Live shows with builders and founders. Latest: Affi Network on on-chain incentives.</p>
+        <span class="go">Watch on YouTube ↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="make">
+  <div class="wrap make">
+    <div>
+      <h2>Make your own universe</h2>
+      <p class="sub">Built for students and teachers. Turn a list of what you've made, learned and given into a universe you can share with one link.</p>
+      <ol class="steps">
+        <li>List your work: a title, a kind, a month. Paste from a spreadsheet if you like.</li>
+        <li>Press Open. Each kind of work becomes a galaxy, each piece a star.</li>
+        <li>Share the link. Nothing is uploaded: your list lives inside the link itself.</li>
+      </ol>
+      <div class="cta">
+        <a class="btn main" href="https://claude.ai/artifact/AFihxaFrau997zwcqKZ6ZN" target="_blank" rel="noopener">✦ Start building</a>
+        
+      </div>
+    </div>
+    <img src="assets/front/galaxy.jpg" alt="Inside one galaxy: stars labelled with pieces of work" loading="lazy" width="960" height="540" />
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="https://consciousconcepts.substack.com" target="_blank" rel="noopener">Substack</a>
+      <a href="https://x.com/NicholasKGarvin" target="_blank" rel="noopener">X</a>
+      <a href="https://www.linkedin.com/in/nick-garvin" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://claude.ai/artifact/F4U5R1fxLXGdiixKC1ZJQF" target="_blank" rel="noopener">Universe</a>
+      <a href="https://claude.ai/artifact/AFihxaFrau997zwcqKZ6ZN" target="_blank" rel="noopener">Builder</a>
+      
+    </div>
+    <div>© <span id="yr">2026</span> Nick Garvin</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  Promise.all([get('world/content.json'), get('world/feed.json')]).then(([c, f]) => {
+    if (c && c.zones) {
+      const items = c.zones.flatMap((z) => z.items).filter((i) => i.hash);
+      const known = new Set(items.map((i) => i.url).filter(Boolean));
+      const extra = ((f && f.items) || []).filter((i) => i.url && !known.has(i.url));
+      const first = Math.min(...items.map((i) => +String(i.date).slice(0, 4)).filter(Boolean));
+      document.getElementById('s-n').textContent = c.zones.reduce((a, z) => a + Math.max(z.total || 0, z.items.filter((i) => i.hash).length), 0) + extra.length;
+      document.getElementById('s-g').textContent = c.zones.length;
+      document.getElementById('s-y').textContent = new Date().getFullYear() - first + 1;
+    }
+    const news = [...((c && c.zones.find((z) => z.id === 'web3weekly') || {}).items || []), ...((f && f.items) || [])]
+      .filter((i) => i.url).sort((a, b) => String(b.date).localeCompare(String(a.date)))[0];
+    if (news) {
+      document.getElementById('f-news').href = news.url;
+      document.getElementById('f-news-t').textContent = news.title;
+      document.getElementById('f-news-d').textContent = 'Published ' + new Date(news.date + 'T12:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' }) + '. 88 issues so far; each new one appears here on its own.';
+    }
+  });
+</script>
+
+</body></html>
